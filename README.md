@@ -17,7 +17,7 @@
 
 <p align="left">
   <img src="https://img.shields.io/badge/Diploma-ECE-161B22?style=for-the-badge&labelColor=0284C7" alt="Diploma ECE" /><br/>
-  <strong>TKR College of Engineering and Technology</strong> under State Board of Technical Education and Training, Telangana &nbsp;·&nbsp; <sub>Completed</sub>
+  <strong>TKR College of Engineering and Technology</strong> under State Board of Technical Education and Training (SBTET), Telangana &nbsp;·&nbsp; <sub>Completed</sub>
 </p>
 
 <p align="left">
